@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --color-slate-deep: #111c2a;
+  --color-slate-panel: #192739;
+  --color-slate-line: #243449;
+  --color-canvas: #f5f6f8;
+  --color-accent: #c9410c;
+  --color-accent-hover: #ad3608;
+  --color-accent-bright: #fb923c;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f5f6f8;
+  color: #111c2a;
+  font-family: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Custom range slider for the estimator workbench */
+input[type='range'].studio-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 9999px;
+  background: #dce2ea;
+  outline: none;
+}
+
+input[type='range'].studio-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #111c2a;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(17, 28, 42, 0.25);
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease;
+}
+
+input[type='range'].studio-range::-webkit-slider-thumb:hover {
+  background: #c9410c;
+  transform: scale(1.08);
+}
+
+input[type='range'].studio-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #111c2a;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(17, 28, 42, 0.25);
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease;
+}
+
+input[type='range'].studio-range:focus-visible {
+  box-shadow: 0 0 0 3px rgba(201, 65, 12, 0.35);
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff;
+  }
+}

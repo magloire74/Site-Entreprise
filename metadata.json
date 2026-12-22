@@ -1,0 +1,6 @@
+{
+  "name": "Équerre & Code — Modélisation 3D SketchUp & Mini-SaaS Bâtiment",
+  "description": "Indépendant en modélisation 3D SketchUp et outils web sur-mesure pour les professionnels et artisans du bâtiment. Approche terrain issue de la maintenance des bâtiments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
